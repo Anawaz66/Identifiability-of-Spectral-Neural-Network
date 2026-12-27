@@ -1,0 +1,6 @@
+depth 4-4 N<=100: 1961225 graphs, A 35672, L 0, joint 0
+depth 5-5 N<=50: 1061680 graphs, A 87701, L 0, joint 0
+depth 6-6 N<=36: 974304 graphs, A 14121, L 17258, joint 0
+depth 7-7 N<=30: 1019265 graphs, A 20884, L 0, joint 0
+depth 8-8 N<=27: 1110395 graphs, A 5951, L 419, joint 234
+depth 9-9 N<=25: 1022527 graphs, A 4328, L 949, joint 1

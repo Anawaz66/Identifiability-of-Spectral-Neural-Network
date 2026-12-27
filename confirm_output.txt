@@ -1,0 +1,2 @@
+pairs8.txt: all 234 pairs confirmed exactly, 234 in the family of Theorem 10(ii)
+pairs9.txt: all 1 pairs confirmed exactly

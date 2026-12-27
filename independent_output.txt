@@ -1,0 +1,11 @@
+T9: no coincidence among 1225 graphs
+T10: all 60 pairs passed
+depth 9 pair: passed
+T8: m = 3  n^5*error at n = 30, 60, 90: [-5.19, -5.06, -5.02]
+T8: m = 6  n^5*error at n = 30, 60, 90: [-11.82, -11.35, -11.2]
+T8: m = 7  n^5*error at n = 30, 60, 90: [-12.85, -12.27, -12.09]
+T11: all 300 checks passed
+C9: all 100 checks passed
+T11: the assumption is needed (all edges removed: rank 0)
+S2: bound exceeded in 0 of 900 trials (5% allowed); largest ratio 0.32
+independent check: all passed
